@@ -1,0 +1,18 @@
+https://www.tranktechnologies.com/
+//a[text()="Verticals"]
+//li[@data-id="trading"]
+//a[text()="Stock Trading"]
+//a[text()="Paper Trading"]
+//a[text()="CFD Trading"]
+//a[contains(text(), "Trading App")]
+//a[text()="Algo Trading"]
+//div[@id="trading"]//a[contains(@href,"custom-trading-software-development-company")] 
+//a[text()="Web Portal Trading"]
+
+//li[@data-id="retailEcommerce"]
+//div[@id="retailEcommerce"]//a[contains(@href, "ecommerce-web-development")]
+//a[text()="eCommerce App Development"]
+
+//li[@data-id="healthcare"]
+//div[@id="healthcare"]//a[contains(@href, "diet-and-nutrition")]
+//a[text()="Health tracking App"]

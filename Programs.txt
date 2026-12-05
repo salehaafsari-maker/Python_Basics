@@ -1,0 +1,83 @@
+20th sep (if loop)
+WAP to check the eligibility criteria for voting 
+WAP to check the eligibility criteria for participating in election
+WAP to check the eligibility criteria for voting & participating in election
+WAP to find greatest of 3 numbers a=10,b=27,c=6.
+WAP to check whether 10 is divisible in both 2 and 4.
+WAP to check whether 8 is divisible in either 3 or 4.
+WAP to print Grades:
+Grade A: if marks is beteween 76 and 100
+Grade B: if marks is beteween  51 and 75
+Grade C: if marks is beteween 26 and 50
+Grade D: if marks is beteween 0 and 25
+Write a Python program to check if a number is positive, negative, or zero.
+Write a Python code to check if a number is even or odd
+Write a Python program to find the maximum of three numbers
+
+26th sep (for and while loop)
+Exercise 1: Print first 10 natural numbers using for loop
+Exercise 2: Calculate sum of all numbers from 1 to a given number
+Exercise 3: Print multiplication table of a given number
+Exercise 4: Display a message “Done” after the successful execution of the for loop
+Exercise 5: Display numbers from -10 to -1 using for loop
+
+Exercise 1: Print first 10 natural numbers using while loop
+Exercise 2: Calculate sum of all numbers from 1 to a given number
+Exercise 3: Print multiplication table of a given number
+Exercise 4: Count the total number of digits in a number
+
+27th sep (String and list)
+Exercise 1. Perform Basic List Operations
+Exercise 2. Perform List Manipulation
+Exercise 3. Sum and Average of All Numbers in a List
+Exercise 4. Find Maximum and Minimum from List
+Exercise 5. Calculate the Product of All Elements
+Exercise 6. Count Even and Odd Numbers
+Exercise 7. Reverse a List
+Exercise 8. Sort a List of Numbers
+Exercise 9. Create a Copy of a List
+Exercise 10. Combine Two Lists
+[12:04 pm, 27/9/2026] +91 70043 06340: Access the third element of a list
+List Length: Print the total number of items
+Check if the list is empty
+[12:04 pm, 27/9/2026] +91 70043 06340: Change Element: Change the second element of a list to 200 and print the updated list.
+Append Element: Add 600 o the end of a list and print the new list.
+Insert Element: Insert 300 at the third position (index 2) of a list and print the result.
+Remove Element (by value): Remove 600 from the list and print the list.
+Remove Element (by index): Remove the element at index 0 from the list print the list.
+
+3rd OCT (Tuple and Sets)
+[11:18 am, 3/10/2026] +91 70043 06340: 
+Exercise 1: Basic Tuple Operations
+Exercise 2: The Trailing Comma
+Exercise 3: Tuple Repetition
+Exercise 4: Tuple Concatenation
+Exercise 5: Tuple Slicing
+Exercise 6: Tuple Reversal
+Exercise 7: Counting
+Exercise 8: Tuple Unpacking
+Exercise 9: The Swap Trick
+Exercise 10: Nested Tuple Access
+[11:18 am, 3/10/2026] +91 70043 06340: Purpose: This exercise introduces you to the fundamental building blocks of working with tuples: creating them, retrieving individual elements using index positions, and measuring their size using len(). These are the first skills you need before working with any tuple-based data.
+Exercise 1: Basic Set Operations
+Exercise 2: Clear All Elements
+Exercise 3: Find the Length of a Set
+Exercise 4: Check if a Set is Empty
+Exercise 5: Union of Sets
+Exercise 6: Intersection of Sets
+Exercise 7: Difference of Sets
+Exercise 8: Symmetric Difference
+Exercise 9: Find Max and Min
+Exercise 10: Sum of Set Elements
+
+4th OCT (Dictionary)
+Exercise 1: Basic Dictionary Operations
+Exercise 2: Dictionary Operations
+Exercise 3: Dictionary from Two Lists
+Exercise 4: Clear Dictionary
+Exercise 5: Merge Dictionaries
+Exercise 6: Access Nested Dictionary
+Exercise 7: Access ‘history’ Key From a Nested Dictionary
+Exercise 8: Initialize Dictionary with Default Values
+Exercise 9: Rename a Key of Dictionary
+Exercise 10: Delete a List of Keys
